@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="id" data-role="fullstack">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Choerul Pajri — Full-Stack Developer & Data Analyst</title>
+<meta name="description" content="Portofolio Choerul Pajri, lulusan Sistem Informasi UNIKOM. Berfokus pada pengembangan aplikasi web, perancangan sistem, dan analisis data.">
+<meta name="theme-color" content="#0F1432">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Choerul Pajri — Full-Stack Developer & Data Analyst">
+<meta property="og:description" content="Lulusan Sistem Informasi UNIKOM dengan pengalaman proyek pengembangan aplikasi web dan analisis data.">
+<meta name="twitter:card" content="summary">
+<script>
+  /* pilih peran sebelum halaman digambar supaya tidak berkedip */
+  (function(){
+    var r = 'fullstack';
+    try{
+      var q = new URLSearchParams(location.search).get('role');
+      var s = localStorage.getItem('pf-role');
+      if(q === 'analyst' || q === 'fullstack') r = q; else if(s === 'analyst' || s === 'fullstack') r = s;
+    }catch(e){}
+    document.documentElement.setAttribute('data-role', r);
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="portfolio-redesign.css">
+<link rel="stylesheet" href="studio.css?v=4">
+</head>
+<body>
+
+<a class="skip" href="#main">Lewati ke konten</a>
+<div class="sr-only" id="roleStatus" role="status" aria-live="polite"></div>
+
+<nav class="dark" aria-label="Navigasi utama">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="brand-full">Choerul Pajri</span><span class="brand-short" aria-hidden="true">CP</span></a>
+    <div class="roleswitch" role="group" aria-label="Pilih sisi portofolio">
+      <a href="?role=fullstack" data-role-link="fullstack">Full-Stack</a>
+      <a href="?role=analyst" data-role-link="analyst">Data Analyst</a>
+    </div>
+    <div class="navlinks" id="navlinks">
+      <a href="#tentang">Tentang</a>
+      <a data-for="fullstack" href="#keahlian">Keahlian</a>
+      <a data-for="fullstack" href="#proyek">Proyek</a>
+      <a data-for="fullstack" href="#proses">Proses</a>
+      <a data-for="analyst" href="#keahlian-data">Keahlian</a>
+      <a data-for="analyst" href="#dashboard">Dashboard</a>
+      <a data-for="analyst" href="#analisis">Analisis</a>
+      <a data-for="analyst" href="#metode">Metode</a>
+      <a class="cta" href="#kontak">Hubungi saya</a>
+    </div>
+    <button class="navtoggle" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Buka menu"><span aria-hidden="true">☰</span></button>
+  </div>
+</nav>
+
+<header class="hero dark" id="top">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="rolepick" role="group" aria-label="Pilih sisi portofolio">
+        <p class="rolepick-label">Jelajahi portofolio berdasarkan bidang:</p>
+        <div class="rolepick-btns">
+          <a class="rp" href="?role=fullstack" data-role-link="fullstack"><span class="rp-title">Full-Stack Developer</span><span class="rp-sub">Website dan sistem informasi</span></a>
+          <a class="rp" href="?role=analyst" data-role-link="analyst"><span class="rp-title">Data Analyst</span><span class="rp-sub">Analisis dan dashboard data</span></a>
+        </div>
+      </div>
+      <h1 data-for="fullstack">
+        <span>Dari kebutuhan</span>
+        <span>jadi sistem</span>
+        <span>yang bisa dipakai.</span>
+      </h1>
+      <h1 data-for="analyst">
+        <span>Dari data mentah</span>
+        <span>jadi keputusan</span>
+        <span>yang terukur.</span>
+      </h1>
+      <p class="hero-sub" data-for="fullstack">Saya <strong>Choerul Pajri</strong>, lulusan S1 Sistem Informasi Universitas Komputer Indonesia (UNIKOM) dengan minat pada pengembangan aplikasi web dan sistem informasi. Saya terbiasa mengerjakan proses pengembangan dari memahami kebutuhan pengguna, menyusun alur dan struktur database, hingga membangun serta menguji fitur aplikasi. Melalui proyek akademik, magang, dan proyek mandiri, saya terus mengembangkan kemampuan di sisi frontend maupun backend. Saat ini saya terbuka untuk kesempatan sebagai Junior Web Developer atau Full-Stack Developer.</p>
+      <p class="hero-sub" data-for="analyst">Saya <strong>Choerul Pajri</strong>, lulusan S1 Sistem Informasi UNIKOM dan pemegang sertifikasi Certified Associate Data Scientist dari BNSP. Saya memiliki minat pada analisis data bisnis dan lingkungan, mulai dari menyiapkan serta memeriksa kualitas data, mengeksplorasi pola, hingga menyusun visualisasi yang membantu menjelaskan temuan. Dalam portofolio ini, saya mengembangkan proyek analisis penjualan ritel dan data kebakaran hutan dan lahan dalam bentuk dashboard interaktif. Saat ini saya terbuka untuk kesempatan sebagai Data Analyst entry-level.</p>
+      <div class="hero-btns">
+        <a data-for="fullstack" href="#proyek" class="btn btn-yellow">Lihat proyek saya</a>
+        <a data-for="analyst" href="#dashboard" class="btn btn-yellow">Lihat dashboard</a>
+        <a href="mailto:pajrichoerul@gmail.com" class="btn btn-line">Kirim email</a>
+      </div>
+      <p class="avail" data-for="fullstack"><span aria-hidden="true"></span>Terbuka untuk peluang Junior Web Developer / Full-Stack Developer</p>
+      <p class="avail" data-for="analyst"><span aria-hidden="true"></span>Terbuka untuk peluang Data Analyst tingkat pemula</p>
+    </div>
+
+    <div class="tagwrap" id="tag">
+      <span class="peg" aria-hidden="true"></span>
+      <span class="string" aria-hidden="true"></span>
+      <div class="tag">
+        <div class="tag-body">
+          <span class="hole" aria-hidden="true"></span>
+          <figure class="tag-photo">
+            <span class="fallback" aria-hidden="true">CP</span>
+            <img src="foto.jpeg" width="204" height="260" alt="Foto Choerul Pajri" onerror="this.style.display='none'">
+          </figure>
+          <dl class="care">
+            <div><dt>Nama</dt><dd>Choerul Pajri</dd></div>
+            <div><dt>Lulusan</dt><dd>S1 Sistem Informasi</dd></div>
+            <div><dt>Fokus</dt><dd>Pengembangan web & data</dd></div>
+            <div data-for="fullstack"><dt>Posisi</dt><dd>Full-stack web</dd></div>
+            <div data-for="analyst"><dt>Posisi</dt><dd>Data analyst</dd></div>
+            <div data-for="analyst"><dt>Sertifikasi</dt><dd>BNSP Data Scientist</dd></div>
+            <div><dt>Asal</dt><dd>Cimahi, Jawa Barat</dd></div>
+          </dl>
+          <span class="barcode" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="recruiter" id="ringkasan">
+  <div class="wrap">
+    <h2>Profil profesional</h2>
+    <div class="rc-grid" data-for="fullstack">
+      <div class="rc-card"><span class="rc-label">Bidang yang dituju</span><p class="rc-big">Junior Web Developer atau Full-Stack Developer</p><ul class="rc-list"><li>Lulusan S1 Sistem Informasi UNIKOM, IPK 3,49 (2026)</li><li>Berbasis di Cimahi, Jawa Barat</li></ul></div>
+      <div class="rc-card"><span class="rc-label">Kompetensi utama</span><p class="rc-big">Mengembangkan aplikasi web dari analisis hingga deployment</p><ul class="rc-list"><li>Merancang alur pengguna dan database</li><li>Membangun dengan PHP, JavaScript, React/Next.js</li><li>Menyimpan data dengan MySQL dan Supabase</li></ul></div>
+      <div class="rc-card"><span class="rc-label">Pengalaman dan proyek</span><p class="rc-big">3 proyek nyata</p><ul class="rc-list"><li>Skripsi: sistem penjualan CD 133, online dengan 4 peran pengguna</li><li>Magang: sistem pendaftaran BBSPJIT (Next.js, Supabase)</li><li>Sertifikasi Certified Associate Data Scientist (BNSP)</li></ul></div>
+    </div>
+    <div class="rc-grid" data-for="analyst">
+      <div class="rc-card"><span class="rc-label">Posisi yang saya cari</span><p class="rc-big">Data Analyst entry-level</p><ul class="rc-list"><li>Fresh graduate S1 Sistem Informasi UNIKOM, IPK 3.49, lulus 2026</li><li>Bersertifikat Certified Associate Data Scientist (BNSP)</li></ul></div>
+      <div class="rc-card"><span class="rc-label">Yang bisa saya kerjakan</span><p class="rc-big">Mengolah data menjadi informasi yang mudah ditelusuri</p><ul class="rc-list"><li>Membersihkan dan memeriksa kualitas data</li><li>Menganalisis penjualan dan perilaku pelanggan (RFM, kohort)</li><li>Menyajikan hasil sebagai dashboard interaktif</li></ul></div>
+      <div class="rc-card"><span class="rc-label">Buktinya</span><p class="rc-big">Dua proyek dashboard analisis</p><ul class="rc-list"><li>Retail: 541.909 baris transaksi, 19.960 invoice, 38 negara</li><li>Karhutla: luas kebakaran per provinsi 2018 sampai 2026</li><li>Setiap temuan disertai batasan datanya</li></ul></div>
+    </div>
+    <div class="rc-actions">
+      <a class="btn btn-yellow" href="mailto:pajrichoerul@gmail.com">Hubungi lewat email</a>
+      <a class="btn btn-ink" data-for="fullstack" href="#keahlian">Lihat detail keahlian</a>
+      <a class="btn btn-ink" data-for="analyst" href="#keahlian-data">Lihat detail keahlian</a>
+      <a class="rc-link" href="https://www.linkedin.com/in/choerul-pajri-6693a12b9/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="rc-link" href="https://github.com/choerulpajri" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="tentang">
+  <div class="wrap">
+    <h2 data-for="fullstack">Mengembangkan sistem berdasarkan kebutuhan pengguna</h2>
+    <h2 data-for="analyst">Menggunakan analisis data untuk memahami pola dan tren</h2>
+    <div>
+      <p data-for="fullstack">Saya merupakan lulusan S1 Sistem Informasi Universitas Komputer Indonesia (UNIKOM), dengan minat pada <strong>pengembangan aplikasi web, analisis sistem, perancangan database, dan UI/UX</strong>.</p>
+      <p data-for="fullstack">Dalam pengerjaan proyek, saya memulai dengan mengidentifikasi kebutuhan pengguna, menyusun pemodelan UML dan struktur database, kemudian mengembangkan antarmuka serta menguji fungsi sistem. Saya terus memperdalam teknologi yang relevan untuk meningkatkan kualitas dan efektivitas pengembangan.</p>
+      <p data-for="analyst">Saya merupakan lulusan S1 Sistem Informasi Universitas Komputer Indonesia (UNIKOM), dengan ketertarikan pada <strong>analisis data bisnis dan lingkungan</strong>. Saya berupaya menyajikan data secara terstruktur agar pola, tren, dan informasi penting lebih mudah dipahami.</p>
+      <p data-for="analyst">Dalam analisis, saya merumuskan pertanyaan, memeriksa kualitas data, melakukan eksplorasi, lalu memilih metrik dan visualisasi yang sesuai. Saya juga mencantumkan batasan data agar hasil analisis tidak ditafsirkan melampaui informasi yang tersedia.</p>
+      <dl class="facts">
+        <div><dt>Pendidikan</dt><dd>S1 Sistem Informasi, Universitas Komputer Indonesia. IPK 3.49, lulus 2026.</dd></div>
+        <div><dt>Sertifikasi</dt><dd>Certified Associate Data Scientist (BNSP), berlaku September 2025 sampai September 2028.</dd></div>
+        <div><dt>Berbasis di</dt><dd>Cimahi, Jawa Barat.</dd></div>
+      </dl>
+      <a class="link switch-link" data-for="fullstack" href="?role=analyst" data-role-link="analyst">Lihat sisi data analyst saya: dashboard interaktif</a>
+      <a class="link switch-link" data-for="analyst" href="?role=fullstack" data-role-link="fullstack">Lihat sisi full-stack saya: sistem informasi yang saya bangun</a>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="keahlian" data-for="fullstack">
+  <div class="wrap">
+    <h2>Keahlian dan teknologi</h2>
+    <p class="lead-light">Teknologi dan metode yang saya gunakan dalam proyek, beserta tingkat pengalaman penerapannya.</p>
+    <ul class="sk-legend" aria-label="Arti label"><li class="lv-used">Dipakai di proyek</li><li class="lv-learn">Dasar / dipelajari</li><li class="lv-now">Sedang belajar</li></ul>
+    <div class="skillgrid">
+      <article class="skill-card"><h3>Membangun website dan aplikasi web</h3><p class="sk-plain">Mengembangkan aplikasi web dengan menghubungkan antarmuka, logika aplikasi, dan pengelolaan data.</p><ul class="sk-tools"><li class="lv-used">PHP<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">JavaScript<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">HTML<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">CSS<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">React<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Next.js<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Tailwind CSS<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-learn">Node.js<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-learn">Java<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-learn">C<span class="sr-only"> (Dasar / dipelajari)</span></li></ul><p class="sk-proof"><strong>Buktinya:</strong> dipakai di <a href="#proyek">CD 133 Production, BBSPJIT, dan Momo&rsquo;s Memory</a>.</p></article>
+      <article class="skill-card"><h3>Merancang dan mengelola database</h3><p class="sk-plain">Merancang struktur penyimpanan agar data pengguna, transaksi, dan dokumen terorganisasi serta mudah dikelola.</p><ul class="sk-tools"><li class="lv-used">MySQL<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Supabase<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">phpMyAdmin<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-learn">Oracle<span class="sr-only"> (Dasar / dipelajari)</span></li></ul><p class="sk-proof"><strong>Contoh penerapan:</strong> <a href="#proyek">database pesanan, pembayaran, dan produksi pada CD 133 serta pengelolaan data dan berkas peserta di BBSPJIT</a>.</p></article>
+      <article class="skill-card"><h3>Menganalisis kebutuhan dan merancang sistem</h3><p class="sk-plain">Menganalisis kebutuhan pengguna dan memodelkan alur sistem sebelum proses implementasi.</p><ul class="sk-tools"><li class="lv-used">UML<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Metode Waterfall<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">UI/UX<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-learn">Figma<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-learn">Canva<span class="sr-only"> (Dasar / dipelajari)</span></li></ul><p class="sk-proof"><strong>Contoh penerapan:</strong> <a href="#proyek">perancangan sistem CD 133 untuk empat peran pengguna, mulai dari analisis kebutuhan hingga pengujian</a>.</p></article>
+      <article class="skill-card"><h3>Mengelola kode dan menayangkan aplikasi</h3><p class="sk-plain">Mengelola kode sumber dan melakukan deployment agar aplikasi dapat diakses melalui internet.</p><ul class="sk-tools"><li class="lv-used">Git dan GitHub<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Shared hosting (cPanel)<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">AI tools<span class="sr-only"> (Dipakai di proyek)</span></li></ul><p class="sk-proof"><strong>Contoh penerapan:</strong> <a href="#proyek">proses deployment aplikasi CD 133 ke shared hosting</a>.</p></article>
+      <article class="skill-card"><h3>Mengolah dan membaca data</h3><p class="sk-plain">Melakukan pembersihan, eksplorasi, dan peringkasan data untuk menyusun visualisasi serta dashboard.</p><ul class="sk-tools"><li class="lv-used">Analisis data<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Dashboard interaktif<span class="sr-only"> (Dipakai di proyek)</span></li></ul><p class="sk-proof"><strong>Buktinya:</strong> bersertifikat Certified Associate Data Scientist (BNSP); lihat <a href="?role=analyst" data-role-link="analyst">sisi Data Analyst</a> untuk dashboardnya.</p></article>
+      <article class="skill-card"><h3>Perkakas pendukung</h3><p class="sk-plain">Perangkat pendukung untuk kebutuhan produktivitas dan penyusunan materi.</p><ul class="sk-tools"><li class="lv-learn">Microsoft Office<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-learn">Manajemen media sosial<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-learn">Blender (dasar)<span class="sr-only"> (Dasar / dipelajari)</span></li></ul><p class="sk-proof"><strong>Catatan:</strong> <a href="#tentang">perkakas ini masih saya pelajari secara mandiri dan belum saya cantumkan sebagai teknologi utama dalam proyek</a>.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="keahlian-data" data-for="analyst">
+  <div class="wrap">
+    <h2>Keahlian saya, dijelaskan sederhana</h2>
+    <p class="lead-light">Metode analisis dan perangkat yang diterapkan dalam proyek, beserta tingkat pengalaman penggunaannya.</p>
+    <ul class="sk-legend" aria-label="Arti label"><li class="lv-used">Dipakai di proyek</li><li class="lv-learn">Dasar / dipelajari</li><li class="lv-now">Sedang belajar</li></ul>
+    <div class="skillgrid">
+      <article class="skill-card"><h3>Membersihkan dan memeriksa data</h3><p class="sk-plain">Memeriksa kelengkapan dan konsistensi data, lalu mendokumentasikan kriteria data yang disertakan dalam analisis.</p><ul class="sk-tools"><li class="lv-used">Data cleaning<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Pemeriksaan kualitas data<span class="sr-only"> (Dipakai di proyek)</span></li></ul><p class="sk-proof"><strong>Contoh penerapan:</strong> <a href="#analisis">pemeriksaan kualitas data pada Retail Sales Explorer, termasuk pencatatan 11.805 baris yang dikecualikan dari 541.909 baris data</a>.</p></article>
+      <article class="skill-card"><h3>Menganalisis penjualan dan pelanggan</h3><p class="sk-plain">Menganalisis tren penjualan, kontribusi produk dan wilayah, serta karakteristik dan nilai pelanggan.</p><ul class="sk-tools"><li class="lv-used">Analisis tren<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Segmentasi RFM<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Analisis kohort<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Analisis per negara<span class="sr-only"> (Dipakai di proyek)</span></li></ul><p class="sk-proof"><strong>Contoh penerapan:</strong> <a href="#analisis">analisis segmen pelanggan, retensi kohort, dan tren penjualan bulanan pada proyek retail</a>.</p></article>
+      <article class="skill-card"><h3>Membuat dashboard interaktif</h3><p class="sk-plain">Menyajikan hasil analisis melalui dashboard dengan filter interaktif dan tabel yang dapat diunduh.</p><ul class="sk-tools"><li class="lv-used">Chart.js<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">Leaflet (peta)<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">JavaScript<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">HTML<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">CSS<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-learn">Power BI<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-now">Tableau<span class="sr-only"> (Sedang belajar)</span></li></ul><p class="sk-proof"><strong>Contoh penerapan:</strong> <a href="#dashboard">dashboard interaktif untuk analisis penjualan ritel dan persebaran karhutla</a>.</p></article>
+      <article class="skill-card"><h3>Menyampaikan insight dan batasannya</h3><p class="sk-plain">Mengomunikasikan hasil analisis secara ringkas serta menjelaskan keterbatasan data dan interpretasinya.</p><ul class="sk-tools"><li class="lv-used">Data storytelling<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">KPI dan visualisasi<span class="sr-only"> (Dipakai di proyek)</span></li></ul><p class="sk-proof"><strong>Contoh penerapan:</strong> <a href="#dashboard">penyajian temuan utama dan catatan metodologi pada masing-masing dashboard</a>.</p></article>
+      <article class="skill-card"><h3>Mengolah data dengan tools umum</h3><p class="sk-plain">Tools yang lazim dipakai analis. Sudah saya pelajari, tetapi belum menjadi bagian dari proyek di portofolio ini.</p><ul class="sk-tools"><li class="lv-learn">Excel<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-learn">SQL<span class="sr-only"> (Dasar / dipelajari)</span></li><li class="lv-learn">Python<span class="sr-only"> (Dasar / dipelajari)</span></li></ul><p class="sk-proof"><strong>Referensi:</strong> <a href="#tentang">sertifikasi Certified Associate Data Scientist dari BNSP dan latar belakang pendidikan</a>.</p></article>
+      <article class="skill-card"><h3>Latar belakang Sistem Informasi</h3><p class="sk-plain">Paham alur sebuah sistem dan bisa membangun aplikasinya sendiri.</p><ul class="sk-tools"><li class="lv-used">MySQL<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">PHP<span class="sr-only"> (Dipakai di proyek)</span></li><li class="lv-used">UML<span class="sr-only"> (Dipakai di proyek)</span></li></ul><p class="sk-proof"><strong>Buktinya:</strong> lihat <a href="?role=fullstack" data-role-link="fullstack">sisi Full-Stack</a> untuk sistem yang saya bangun.</p></article>
+    </div>
+  </div>
+</section>
+
+<section data-for="fullstack" class="projects" id="proyek">
+  <div class="wrap">
+    <h2>Proyek yang sudah saya kerjakan</h2>
+
+    <article class="project">
+      <div class="p-text">
+        <span class="tag-pill t-skripsi">Skripsi</span>
+        <h3>CD 133 Production</h3>
+        <p class="role">Perancang dan pengembang web</p>
+        <p>Sistem informasi penjualan berbasis web untuk jasa konveksi CD 133 Production. Sistem ini membantu proses pemesanan, verifikasi pembayaran, pembaruan status, pelacakan pesanan, produksi, dan laporan penjualan, dengan empat peran pengguna: admin, customer, bagian produksi, dan owner.</p>
+        <p>Saya mengerjakan analisis kebutuhan, pemodelan UML, perancangan database, antarmuka, implementasi, dan pengujian dengan pendekatan Waterfall.</p>
+        <ul class="chips">
+          <li>PHP native</li><li>MySQL</li><li>PDO</li><li>JavaScript</li><li>HTML/CSS</li><li>UML</li>
+        </ul>
+        <a class="link" href="https://cd133.infinityfree.me/cd-133production/customer/dashboard.php" target="_blank" rel="noopener">Buka situs CD 133</a>
+      </div>
+      <aside class="p-visual" aria-label="Sorotan proyek CD 133">
+        <div class="win">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>Sorotan proyek</span></div>
+          <ul class="win-body hl">
+            <li><b>4 peran</b><span>admin, customer, bagian produksi, dan owner, masing-masing dengan tampilan sendiri</span></li>
+            <li><b>6 tahap</b><span>pengembangan dilakukan secara bertahap, dari analisis kebutuhan sampai pengujian</span></li>
+            <li><b>Transaksional</b><span>pengelolaan pesanan dan data dibuat terstruktur sesuai alur bisnis yang dirancang</span></li>
+            <li><b>Zona</b><span>aplikasi berhasil di-deploy ke shared hosting dan dapat diakses secara online</span></li>
+          </ul>
+        </div>
+      </aside>
+    </article>
+
+    <article class="project">
+      <div class="p-text">
+        <span class="tag-pill t-magang">Proyek magang</span>
+        <h3>BBSPJIT: sistem pendaftaran magang</h3>
+        <p class="role">Perancang dan pengembang web</p>
+        <p>Proyek saat magang di BBSPJIT Subtim Umum untuk mendukung pendaftaran peserta magang dan pengelolaan dokumennya. Berkas peserta dikumpulkan dan dikelola secara digital menggunakan aplikasi web.</p>
+        <p>Saya terlibat dalam pengembangan aplikasi web, pengelolaan database, dan penyimpanan dokumen peserta menggunakan Next.js 15, Tailwind CSS, dan Supabase.</p>
+        <ul class="chips">
+          <li>Next.js 15</li><li>React</li><li>Tailwind CSS</li><li>Supabase</li><li>File Storage</li>
+        </ul>
+        <a class="link" href="https://bbtmagang.vercel.app" target="_blank" rel="noopener">Buka bbtmagang.vercel.app</a>
+      </div>
+      <aside class="p-visual" aria-label="Sorotan proyek BBSPJIT">
+        <div class="win">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>Sorotan proyek</span></div>
+          <ul class="win-body hl">
+            <li><b>Next.js 15</b><span>framework utama aplikasi web berbasis React</span></li>
+            <li><b>Supabase</b><span>digunakan untuk database dan penyimpanan berkas peserta</span></li>
+            <li><b>Digital</b><span>pendaftaran dan pengumpulan dokumen tidak lagi serba manual</span></li>
+          </ul>
+        </div>
+      </aside>
+    </article>
+
+    <article class="project">
+      <div class="p-text">
+        <span class="tag-pill t-pribadi">Proyek pribadi</span>
+        <h3>Momo's Memory</h3>
+        <p class="role">Perancang dan pengembang web</p>
+        <p>Konsep produk boneka dengan QR code yang terhubung ke galeri kenangan di website. Pemilik boneka bisa menyimpan dan menampilkan foto-foto kenangan lewat halaman web yang dibuat khusus untuk setiap produk.</p>
+        <ul class="chips">
+          <li>PHP</li><li>MySQL</li><li>UI/UX</li><li>QR code</li>
+        </ul>
+        <a class="link" href="https://momosmemory.free.nf/momos-memory/public/gallery.php?c=9C59449D92&amp;i=1" target="_blank" rel="noopener">Lihat contoh galeri</a>
+      </div>
+      <aside class="p-visual" aria-label="Sorotan proyek Momo's Memory">
+        <div class="win">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>Sorotan proyek</span></div>
+          <ul class="win-body hl">
+            <li><b>QR code</b><span>setiap boneka membawa kode yang langsung membuka galerinya</span></li>
+            <li><b>1 produk, 1 halaman</b><span>galeri kenangan dibuat khusus untuk tiap pemilik</span></li>
+            <li><b>Dibangun sendiri</b><span>dari ide produk, tampilan, sampai website dengan PHP dan MySQL</span></li>
+          </ul>
+        </div>
+      </aside>
+    </article>
+  </div>
+</section>
+
+<section class="dashboards dark" id="dashboard" data-for="analyst">
+  <div class="wrap">
+    <h2>Data, jadi keputusan</h2>
+    <p class="lead">Dua dashboard interaktif dari dataset nyata: Online Retail (541.909 baris, 2010 sampai 2011) dan luas karhutla per provinsi (2018 sampai 2026). Filter berdasarkan negara dan periode, klik batang negara untuk drill-down, lalu unduh tabel sebagai CSV.</p>
+    <ol class="dash-guide" aria-label="Cara memakai dashboard">
+      <li><b>1</b><span>Pilih dashboard: Retail atau Karhutla.</span></li>
+      <li><b>2</b><span>Ubah filter negara dan periode di kanan atas.</span></li>
+      <li><b>3</b><span>Arahkan kursor ke grafik untuk detail, klik batang negara untuk drill-down.</span></li>
+    </ol>
+    <div id="dashMount">
+      <div class="dash-toolbar">
+        <div class="dash-tabs" role="tablist" aria-label="Pilih dashboard">
+          <button class="dash-tab active" data-dashboard="retail" role="tab" aria-selected="true">Business / Retail</button>
+          <button class="dash-tab" data-dashboard="fire" role="tab" aria-selected="false">Karhutla</button>
+        </div>
+        <label class="dash-filter">Negara
+          <select id="dashCountry"><option value="all">Semua negara</option></select>
+        </label>
+        <label class="dash-filter">Periode
+          <select id="dashYear"><option value="all">Semua periode</option><option value="2010">2010</option><option value="2011">2011</option></select>
+        </label>
+      </div>
+      <div class="demo-notice"><span>●</span> SUMBER DATA — retail dihitung dari Online Retail.xlsx (transaksi valid saja); karhutla dihitung dari file luas-karhutla-provinsi. Semua angka dihitung langsung dari file tersebut, bukan data contoh.</div>
+      <div class="dashboard-view active" id="retailDashboard">
+        <div class="dash-title-row"><div><span class="tiny-label">BUSINESS ANALYTICS</span><h3>Retail Sales Performance</h3><p>Online Retail · 1 Des 2010 – 9 Des 2011 · <span id="retailContext">semua negara, semua periode</span></p></div><span class="data-badge">DATA DIOLAH</span></div>
+        <div class="dash-kpis">
+          <article class="dash-kpi"><span>Total revenue</span><strong id="retailRevenue">£—</strong><small id="retailRevenueNote">Σ Quantity × UnitPrice (baris valid)</small></article>
+          <article class="dash-kpi"><span>Orders / invoices</span><strong id="retailOrders">—</strong><small>Invoice valid yang unik</small></article>
+          <article class="dash-kpi"><span>Units sold</span><strong id="retailUnits">—</strong><small>Quantity bersih setelah pembersihan</small></article>
+          <article class="dash-kpi"><span>Avg. order value</span><strong id="retailAov">—</strong><small>Revenue ÷ jumlah invoice</small></article>
+          <article class="dash-kpi"><span>Pelanggan unik</span><strong id="retailCustomers">—</strong><small id="retailCustomersNote">CustomerID berbeda</small></article>
+          <article class="dash-kpi"><span>Pelanggan berulang</span><strong id="retailRepeat">—</strong><small>Punya ≥ 2 invoice · semua periode &amp; negara</small></article>
+          <article class="dash-kpi"><span>Nilai pembatalan</span><strong id="retailCanc">—</strong><small id="retailCancNote">Invoice berawalan C</small></article>
+          <article class="dash-kpi"><span>Revenue tanpa CustomerID</span><strong id="retailNoId">—</strong><small id="retailNoIdNote">Semua periode &amp; negara</small></article>
+        </div>
+        <div class="dash-chart-grid">
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Tren bulanan</h4><p>Rata-rata bergerak 3 bulan · <span class="dot-legend g">●</span> puncak · <span class="dot-legend o">●</span> bulan parsial</p></div><div class="map-toggle" role="group" aria-label="Metrik tren"><button class="map-btn active" data-metric="rev">Revenue</button><button class="map-btn" data-metric="inv">Orders</button><button class="map-btn" data-metric="units">Units</button></div></div><div class="dash-chart"><canvas id="retailTrend" role="img" aria-label="Grafik tren bulanan"></canvas></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Pertumbuhan bulanan (MoM)</h4><p id="retailMomSub">Perubahan metrik dibanding bulan sebelumnya, dalam %</p></div></div><div class="dash-chart"><canvas id="retailMom" role="img" aria-label="Grafik pertumbuhan bulan ke bulan"></canvas></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Revenue per negara</h4><p>Klik batang untuk memfilter dashboard · ikut filter periode</p></div><div class="map-toggle" role="group" aria-label="Mode negara"><button class="map-btn active" data-ukmode="all">Semua</button><button class="map-btn" data-ukmode="nouk">Tanpa UK</button></div></div><div class="dash-chart"><canvas id="retailCountry" role="img" aria-label="Grafik revenue per negara"></canvas></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Produk teratas</h4><p id="retailProdSub">Berdasarkan revenue</p></div><div class="map-toggle" role="group" aria-label="Jenis item"><button class="map-btn active" data-prod="phys">Produk fisik</button><button class="map-btn" data-prod="all">Semua item</button></div></div><div class="dash-chart"><canvas id="retailProducts" role="img" aria-label="Grafik produk teratas"></canvas></div><p class="panel-note" id="retailProdNote"></p></article>
+          <article class="dash-panel full"><div class="panel-heading"><div><h4>Pola waktu belanja</h4><p>Revenue menurut hari dan jam transaksi · semua negara &amp; periode · makin pekat = makin besar</p></div></div><p class="scroll-hint">Geser tabel ke samping untuk melihat semua kolom →</p><div class="heat-wrap"><table class="heat-table" id="retailHeat"></table></div><p class="panel-note" id="retailHeatNote"></p></article>
+          <article class="dash-panel full"><div class="panel-heading"><div><h4>Segmentasi pelanggan (RFM)</h4><p id="rfmSub">Recency, Frequency, Monetary · hanya pelanggan ber-CustomerID</p></div></div>
+            <div class="map-split rfm-split"><div class="dash-chart"><canvas id="retailRfm" role="img" aria-label="Grafik jumlah pelanggan per segmen RFM"></canvas></div><p class="scroll-hint">Geser tabel ke samping untuk melihat semua kolom →</p><div class="tbl-wrap"><table class="data-table" id="rfmTable"></table></div></div>
+            <p class="panel-note">Skor R, F, dan M dihitung per kuintil (1–5). Recency = hari sejak pembelian terakhir; Frequency = jumlah invoice; Monetary = total revenue pelanggan. Segmen ditentukan dari skor R dan F.</p></article>
+          <article class="dash-panel full"><div class="panel-heading"><div><h4>Retensi kohort pelanggan</h4><p>Persentase pelanggan yang kembali belanja, per bulan sejak pembelian pertama (M0 = bulan pertama)</p></div></div><p class="scroll-hint">Geser tabel ke samping untuk melihat semua kolom →</p><div class="heat-wrap"><table class="heat-table" id="retailCohort"></table></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Konsentrasi pelanggan</h4><p>Kumulatif revenue menurut persentase pelanggan teratas</p></div></div><div class="dash-chart short2"><canvas id="retailConc" role="img" aria-label="Grafik konsentrasi revenue pelanggan"></canvas></div><div class="tbl-wrap small"><table class="data-table" id="retailTopCust"></table></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Kualitas data</h4><p>Baris yang dikecualikan dari analisis</p></div></div>
+            <div class="dq-stats"><div><span>Baris asli</span><strong id="dqOriginal">—</strong></div><div><span>Dipakai</span><strong id="dqIncluded">—</strong></div><div><span>Dikecualikan</span><strong id="dqExcluded">—</strong></div></div>
+            <div class="dash-chart short"><canvas id="retailQuality" role="img" aria-label="Grafik alasan baris dikecualikan"></canvas></div>
+            <p class="panel-note" id="dqNote"></p></article>
+          <article class="dash-panel full"><div class="panel-heading"><div><h4>Tabel bulanan</h4><p>Mengikuti filter periode dan negara</p></div><button class="dl-btn" id="retailCsv">Unduh CSV</button></div><p class="scroll-hint">Geser tabel ke samping untuk melihat semua kolom →</p><div class="tbl-wrap"><table class="data-table" id="retailTable"></table></div></article>
+        </div>
+        <div class="insight-grid" id="retailInsights"></div>
+        <div class="dash-insight"><strong>Catatan metodologi</strong><p>Revenue = Quantity × UnitPrice pada baris valid; baris dengan quantity negatif, invoice pembatalan (berawalan C), atau harga ≤ 0 dikecualikan. Data berakhir 9 Des 2011 sehingga Desember 2011 parsial dan perbandingan tahun ke tahun tidak apple-to-apple. Filter periode dan negara memengaruhi KPI, tren, MoM, negara, dan tabel; produk mengikuti negara (periode hanya saat semua negara); pola waktu, RFM, kohort, dan konsentrasi selalu memakai seluruh data pelanggan ber-CustomerID. "Produk fisik" mengecualikan kode non-produk seperti DOT (postage), M (manual), POST, AMAZONFEE, B, C2, BANK CHARGES, S, PADS, dan CRUK.</p></div>
+      </div>
+      <div class="dashboard-view" id="fireDashboard">
+        <div class="dash-title-row"><div><span class="tiny-label">ENVIRONMENTAL ANALYTICS</span><h3>Karhutla Explorer</h3><p>Luas kebakaran hutan dan lahan per provinsi, 2018–2026 (2026 belum setahun penuh).</p></div><span class="data-badge">DATA DIOLAH</span></div>
+        <div class="dash-kpis">
+          <article class="dash-kpi"><span>Total luas karhutla</span><strong id="fireAreaTotal">—</strong><small>Akumulasi 2018–2026</small></article>
+          <article class="dash-kpi"><span>Provinsi teratas</span><strong id="fireTopProvince">—</strong><small id="fireTopProvinceArea">Berdasarkan akumulasi luas</small></article>
+          <article class="dash-kpi"><span>Tahun puncak</span><strong id="firePeakYear">—</strong><small id="firePeakNote">Luas tertinggi</small></article>
+          <article class="dash-kpi"><span>Rata-rata tahunan</span><strong id="fireAvg">—</strong><small>2018–2025 (tahun penuh)</small></article>
+          <article class="dash-kpi"><span>Luas tahun 2026*</span><strong id="fireArea2026">—</strong><small>*Belum setahun penuh</small></article>
+          <article class="dash-kpi"><span>Provinsi teratas 2026*</span><strong id="fireTop2026">—</strong><small id="fireTop2026Area">—</small></article>
+          <article class="dash-kpi"><span>Konsentrasi 6 provinsi</span><strong id="fireConc">—</strong><small>Porsi dari total nasional</small></article>
+          <article class="dash-kpi"><span>Perubahan 2025 vs 2024</span><strong id="fireYoyLast">—</strong><small>Dua tahun penuh terakhir</small></article>
+        </div>
+        <div class="dash-chart-grid">
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Tren luas karhutla</h4><p>Hektare per tahun · garis putus-putus = rata-rata 2018–2025</p></div><span class="panel-symbol">↗</span></div><div class="dash-chart"><canvas id="fireTrend" role="img" aria-label="Grafik luas karhutla per tahun"></canvas></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>Perubahan tahunan (YoY)</h4><p>% dibanding tahun sebelumnya · 2026* tidak dihitung karena belum penuh</p></div></div><div class="dash-chart"><canvas id="fireYoy" role="img" aria-label="Grafik perubahan luas karhutla tahun ke tahun"></canvas></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>6 provinsi teratas, 2018–2026</h4><p>Total luas dalam hektare</p></div></div><div class="dash-chart"><canvas id="fireProvince" role="img" aria-label="Grafik provinsi dengan luas karhutla tertinggi"></canvas></div></article>
+          <article class="dash-panel"><div class="panel-heading"><div><h4>6 provinsi teratas, 2026*</h4><p>Luas dalam hektare · periode berjalan</p></div></div><div class="dash-chart"><canvas id="fireProvince2026" role="img" aria-label="Grafik provinsi dengan luas karhutla tertinggi tahun 2026"></canvas></div></article>
+          <article class="dash-panel map-panel full"><div class="panel-heading"><div><h4>Peta &amp; peringkat provinsi</h4><p>Ukuran lingkaran = luas (ha) · posisi di pusat provinsi, bukan titik hotspot</p></div><div class="map-toggle" role="group" aria-label="Periode peta"><button class="map-btn active" data-map="total">2018–2026</button><button class="map-btn" data-map="2026">2026*</button></div></div>
+            <div class="map-split"><div id="fireMap" class="real-map"></div><div class="tbl-side"><div class="tbl-title" id="fireTableTitle"></div><div class="tbl-wrap"><table class="data-table" id="fireTable"></table></div><button class="dl-btn" id="fireCsv">Unduh CSV</button></div></div></article>
+        </div>
+        <div class="insight-grid" id="fireInsights"></div>
+        <div class="dash-insight"><strong>Catatan metodologi</strong><p>Angka adalah luas area terbakar (hektare), bukan jumlah titik hotspot. Peta menempatkan lingkaran di titik pusat provinsi sebagai perkiraan; untuk peta titik hotspot diperlukan tanggal, latitude, longitude, confidence, dan satelit. Penyebab (curah hujan, suhu, penggunaan lahan) tidak bisa disimpulkan dari data ini, jadi temuan di atas bersifat deskriptif. Papua Selatan adalah provinsi baru, sehingga perbandingan antarwaktu untuk wilayah itu perlu hati-hati.</p></div>
+      </div>
+      <div class="dash-footnote">Definisi metrik: revenue = Quantity × UnitPrice (baris valid); AOV = revenue ÷ invoice unik; pangsa = nilai ÷ total pada periode yang sama. Tahun/bulan bertanda * belum lengkap dan tidak dibandingkan langsung dengan periode penuh.</div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="analisis" data-for="analyst">
+  <div class="wrap">
+    <h2>Proyek analisis data</h2>
+
+    <article class="project">
+      <div class="p-text">
+        <span class="tag-pill t-bisnis">Analisis bisnis</span>
+        <h3>Retail Sales Explorer</h3>
+        <p class="role">Analis dan pengembang dashboard</p>
+        <p>Proyek ini menggunakan 541.909 baris transaksi toko online periode Desember 2010–Desember 2011. Analisis mencakup tren pendapatan, kontribusi negara dan produk, pola waktu transaksi, segmentasi pelanggan dengan RFM, retensi kohort, serta kualitas data. Hasilnya disajikan dalam dashboard interaktif dengan filter periode dan negara.</p>
+        <p>Sebelum analisis, saya menerapkan kriteria validasi pada jumlah barang, invoice pembatalan, dan harga satuan. Transaksi dengan jumlah tidak wajar juga ditandai agar pengaruhnya terhadap perhitungan pendapatan dapat ditinjau.</p>
+        <ul class="chips">
+          <li>Data cleaning</li><li>RFM</li><li>Analisis kohort</li><li>JavaScript</li><li>Chart.js</li>
+        </ul>
+        <a class="link" href="#dashboard" data-open="retail">Buka dashboard retail</a>
+      </div>
+      <aside class="p-visual" aria-label="Sorotan analisis retail">
+        <div class="win">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>Sorotan analisis</span></div>
+          <ul class="win-body hl">
+            <li><b>£10,67 jt</b><span>total revenue dari 19.960 invoice valid dan 38 negara</span></li>
+            <li><b>65,6%</b><span>dari 4.338 pelanggan berbelanja lebih dari sekali</span></li>
+            <li><b>2,2%</b><span>baris (11.805) dikecualikan karena tidak valid untuk analisis penjualan</span></li>
+            <li><b>80.995 unit</b><span>satu order dibatalkan di hari yang sama, ditandai agar tidak menyesatkan</span></li>
+          </ul>
+        </div>
+      </aside>
+    </article>
+
+    <article class="project">
+      <div class="p-text">
+        <span class="tag-pill t-lingkungan">Analisis lingkungan</span>
+        <h3>Karhutla Explorer</h3>
+        <p class="role">Analis dan pengembang dashboard</p>
+        <p>Dashboard ini menyajikan luas kebakaran hutan dan lahan per provinsi pada periode 2018–2026. Visualisasi mencakup tren tahunan, perubahan year-on-year, perbandingan antarprovinsi, serta peta persebaran berdasarkan agregasi wilayah.</p>
+        <p>Dataset berisi luas area terbakar, bukan koordinat titik hotspot atau variabel penyebab kebakaran. Karena itu, analisis dibatasi pada pola luas kebakaran dan perbandingan wilayah; faktor seperti cuaca maupun penggunaan lahan tidak disimpulkan dari dataset ini.</p>
+        <ul class="chips">
+          <li>Analisis tren</li><li>Peta Leaflet</li><li>JavaScript</li><li>Chart.js</li>
+        </ul>
+        <a class="link" href="#dashboard" data-open="fire">Buka dashboard karhutla</a>
+      </div>
+      <aside class="p-visual" aria-label="Sorotan analisis karhutla">
+        <div class="win">
+          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>Sorotan analisis</span></div>
+          <ul class="win-body hl">
+            <li><b>5,14 jt ha</b><span>total luas karhutla yang tercatat pada 2018 sampai 2026</span></li>
+            <li><b>2019</b><span>tahun puncak, 1,65 juta ha atau 32,1% dari seluruh total</span></li>
+            <li><b>64,0%</b><span>luas berasal dari enam provinsi teratas, dipimpin Nusa Tenggara Timur</span></li>
+          </ul>
+        </div>
+      </aside>
+    </article>
+  </div>
+</section>
+
+<section data-for="fullstack" class="process dark" id="proses">
+  <div class="wrap">
+    <h2>Tahapan pengembangan sistem</h2>
+    <p class="lead">Pada proyek CD 133 Production, pengembangan mengikuti tahapan metode Waterfall. Pilih setiap tahap untuk melihat aktivitas dan penerapannya pada proyek.</p>
+
+    <div class="flow">
+      <div class="steps" role="tablist" aria-label="Tahapan Waterfall" aria-orientation="vertical">
+        <button role="tab" id="t1" aria-controls="p1" aria-selected="true" style="--i:0"><span class="n">1</span>Analisis kebutuhan</button>
+        <button role="tab" id="t2" aria-controls="p2" aria-selected="false" style="--i:1"><span class="n">2</span>Pemodelan UML</button>
+        <button role="tab" id="t3" aria-controls="p3" aria-selected="false" style="--i:2"><span class="n">3</span>Perancangan database</button>
+        <button role="tab" id="t4" aria-controls="p4" aria-selected="false" style="--i:3"><span class="n">4</span>Perancangan antarmuka</button>
+        <button role="tab" id="t5" aria-controls="p5" aria-selected="false" style="--i:4"><span class="n">5</span>Implementasi</button>
+        <button role="tab" id="t6" aria-controls="p6" aria-selected="false" style="--i:5"><span class="n">6</span>Pengujian</button>
+      </div>
+
+      <div class="panels">
+        <div role="tabpanel" id="p1" aria-labelledby="t1">
+          <h3>Analisis kebutuhan</h3>
+          <p>Saya mulai dengan bertanya: siapa yang memakai sistem ini, dan apa yang mereka kerjakan setiap hari? Jawabannya menentukan fitur mana yang benar-benar perlu dibuat.</p>
+          <p class="ex"><strong>Di CD 133:</strong> memetakan alur jasa konveksi, dari pesanan masuk, pembayaran, produksi, sampai laporan penjualan.</p>
+        </div>
+        <div role="tabpanel" id="p2" aria-labelledby="t2">
+          <h3>Pemodelan UML</h3>
+          <p>Peran dan alur kerja saya gambar lebih dulu dalam diagram UML. Dengan begitu, rancangan bisa dikoreksi bersama sebelum satu baris kode ditulis.</p>
+          <p class="ex"><strong>Di CD 133:</strong> empat peran dipisahkan sejak awal, yaitu admin, customer, bagian produksi, dan owner.</p>
+        </div>
+        <div role="tabpanel" id="p3" aria-labelledby="t3">
+          <h3>Perancangan database</h3>
+          <p>Tabel dan relasi data dirancang agar informasi tersimpan secara terstruktur dan sesuai kebutuhan sistem.</p>
+          <p class="ex"><strong>Di CD 133:</strong> database dirancang untuk mendukung data pesanan, pembayaran, produk, produksi, dan laporan penjualan.</p>
+        </div>
+        <div role="tabpanel" id="p4" aria-labelledby="t4">
+          <h3>Perancangan antarmuka</h3>
+          <p>Setiap peran mendapat tampilan yang sesuai tugasnya, lalu diterjemahkan ke HTML, CSS, dan JavaScript.</p>
+          <p class="ex"><strong>Di CD 133:</strong> customer punya dasbor sendiri untuk memesan dan memantau pesanannya.</p>
+        </div>
+        <div role="tabpanel" id="p5" aria-labelledby="t5">
+          <h3>Implementasi</h3>
+          <p>Rancangan diwujudkan menjadi aplikasi yang berjalan. Di CD 133 saya memakai PHP Native, MySQL, PDO, JavaScript, HTML, dan CSS. Di sistem pendaftaran magang saya memakai Next.js 15 berbasis React, Tailwind CSS, dan Supabase.</p>
+          <p class="ex"><strong>Di CD 133:</strong> aplikasi dan databasenya di-deploy ke shared hosting (cPanel) agar sistem dapat digunakan secara online.</p>
+        </div>
+        <div role="tabpanel" id="p6" aria-labelledby="t6">
+          <h3>Pengujian</h3>
+          <p>Sebelum dianggap selesai, alur utama dicoba dari sisi setiap pengguna, bukan hanya dari sisi pembuatnya.</p>
+          <p class="ex"><strong>Di CD 133:</strong> satu pesanan diikuti dari saat dibuat customer sampai muncul di laporan penjualan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process dark" id="metode" data-for="analyst">
+  <div class="wrap">
+    <h2>Alur kerja analisis data</h2>
+    <p class="lead">Analisis dimulai dengan merumuskan pertanyaan, kemudian dilanjutkan dengan pemeriksaan dan pengolahan data hingga penyajian temuan. Pilih setiap tahap untuk melihat penerapannya.</p>
+
+    <div class="flow">
+      <div class="steps" role="tablist" aria-label="Tahapan analisis data" aria-orientation="vertical">
+        <button role="tab" id="dt1" aria-controls="dp1" aria-selected="true" style="--i:0"><span class="n">1</span>Pertanyaan bisnis</button>
+        <button role="tab" id="dt2" aria-controls="dp2" aria-selected="false" style="--i:1"><span class="n">2</span>Pembersihan data</button>
+        <button role="tab" id="dt3" aria-controls="dp3" aria-selected="false" style="--i:2"><span class="n">3</span>Eksplorasi</button>
+        <button role="tab" id="dt4" aria-controls="dp4" aria-selected="false" style="--i:3"><span class="n">4</span>Visualisasi</button>
+        <button role="tab" id="dt5" aria-controls="dp5" aria-selected="false" style="--i:4"><span class="n">5</span>Insight dan batasan</button>
+      </div>
+
+      <div class="panels">
+        <div role="tabpanel" id="dp1" aria-labelledby="dt1">
+          <h3>Pertanyaan bisnis</h3>
+          <p>Perumusan pertanyaan membantu menentukan metrik, cakupan data, dan pendekatan analisis yang relevan dengan tujuan proyek.</p>
+          <p class="ex"><strong>Di retail:</strong> bagaimana tren revenue, negara dan produk mana yang menonjol, dan pelanggan mana yang paling berharga?</p>
+        </div>
+        <div role="tabpanel" id="dp2" aria-labelledby="dt2">
+          <h3>Pembersihan data</h3>
+          <p>Kualitas data diperiksa sebelum apa pun dihitung. Baris yang tidak valid dikecualikan secara eksplisit dan jumlahnya dicatat, supaya hasilnya bisa dipertanggungjawabkan.</p>
+          <p class="ex"><strong>Di Online Retail:</strong> 11.805 dari 541.909 baris (2,2%) dikecualikan karena quantity negatif, invoice pembatalan, atau harga nol atau negatif. Selain itu, 16,5% revenue tidak punya CustomerID.</p>
+        </div>
+        <div role="tabpanel" id="dp3" aria-labelledby="dt3">
+          <h3>Eksplorasi</h3>
+          <p>Tren, perbandingan, dan segmentasi dihitung dari data yang sudah bersih. Untuk pelanggan, saya memakai RFM dan analisis kohort agar terlihat siapa yang setia dan siapa yang mulai menghilang.</p>
+          <p class="ex"><strong>Di retail:</strong> segmen Champions (1.118 pelanggan) menyumbang sekitar 66% revenue pelanggan yang teridentifikasi.</p>
+        </div>
+        <div role="tabpanel" id="dp4" aria-labelledby="dt4">
+          <h3>Visualisasi</h3>
+          <p>Jenis grafik dipilih sesuai pertanyaan: KPI untuk ringkasan, garis untuk waktu, heatmap untuk pola, peta untuk sebaran. Pengguna bisa memfilter dan menelusuri sendiri.</p>
+          <p class="ex"><strong>Di dashboard:</strong> filter negara dan periode, klik batang untuk drill-down, dan tabel yang bisa diunduh sebagai CSV.</p>
+        </div>
+        <div role="tabpanel" id="dp5" aria-labelledby="dt5">
+          <h3>Insight dan batasan</h3>
+          <p>Temuan ditulis bersama batasannya: apa yang bisa disimpulkan dari data, dan apa yang tidak.</p>
+          <p class="ex"><strong>Di karhutla:</strong> data hanya memuat luas area per provinsi, jadi penyebab seperti cuaca atau penggunaan lahan tidak disimpulkan. <strong>Di retail:</strong> order outlier 80.995 unit yang dibatalkan ditandai karena menggelembungkan revenue.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact dark" id="kontak">
+  <div class="wrap">
+    <h2 data-for="fullstack">Diskusi peluang pengembangan web</h2>
+    <h2 data-for="analyst">Diskusi peluang analisis data</h2>
+    <p data-for="fullstack">Saya terbuka untuk berdiskusi mengenai peluang kerja, kolaborasi proyek, maupun pengembangan sistem informasi.</p>
+    <p data-for="analyst">Saya terbuka untuk berdiskusi mengenai peluang kerja tingkat pemula, kolaborasi analisis, maupun pengolahan data.</p>
+    <div class="contact-btns">
+      <a class="btn btn-yellow" href="mailto:pajrichoerul@gmail.com">Kirim email ke pajrichoerul@gmail.com</a>
+      <button class="btn btn-line" type="button" id="copyMail">Salin alamat email</button>
+    </div>
+    <div class="contact-links">
+      <a href="https://github.com/choerulpajri" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/choerul-pajri-6693a12b9/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <p>© <span id="year">2026</span> Choerul Pajri. Dibuat dengan HTML, CSS, dan JavaScript.</p>
+    <p class="foot-switch"><a data-for="fullstack" href="?role=analyst" data-role-link="analyst">Lihat sisi Data Analyst →</a><a data-for="analyst" href="?role=fullstack" data-role-link="fullstack">Lihat sisi Full-Stack →</a></p>
+  </div>
+</footer>
+
+<a class="totop" href="#top" aria-label="Kembali ke atas">↑</a>
+<script src="script.js"></script>
+<script src="studio.js?v=3" defer></script>
+</body>
+</html>
